@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume Parser & Scoring Platform</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Resume Parser & Scoring Platform</h1>
+      <p>Upload a resume (PDF, DOCX, or TXT) to analyze and score candidates instantly.</p>
+    </header>
+    <main>
+      <form id="uploadForm">
+        <label for="jobDesc" class="file-label">Paste Job Description</label>
+        <textarea id="jobDesc" name="jobDesc" rows="6" placeholder="Paste the job description here..." required></textarea>
+        <label for="resumeFile" class="file-label">Choose Resume File</label>
+        <input type="file" id="resumeFile" name="resumeFile" accept=".pdf,.docx,.txt" required />
+        <button type="submit">Upload & Analyze</button>
+      </form>
+      <section id="results" class="hidden">
+        <h2>Analysis Results</h2>
+        <div id="parsedData"></div>
+        <div id="scoreReport"></div>
+      </section>
+      <div id="error" class="error hidden"></div>
+    </main>
+    <footer>
+      <p>&copy; 2024 Intelligent Resume Scoring Platform</p>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
